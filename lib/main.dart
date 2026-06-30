@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'screens/imc_calculator_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -181,6 +182,42 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 40),
 
+                    // Botão Calculadora IMC
+                    SizedBox(
+                      width: double.infinity,
+                      child: ElevatedButton.icon(
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) =>
+                                  const ImcCalculatorScreen(),
+                            ),
+                          );
+                        },
+                        icon: const Icon(Icons.calculate, size: 24),
+                        label: const Text('Calculadora IMC'),
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: const Color(0xFF6C63FF),
+                          foregroundColor: Colors.white,
+                          padding: const EdgeInsets.symmetric(vertical: 18),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(16),
+                          ),
+                          textStyle: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w600,
+                            letterSpacing: 0.5,
+                          ),
+                          elevation: 8,
+                          shadowColor:
+                              const Color(0xFF6C63FF).withValues(alpha: 0.4),
+                        ),
+                      ),
+                    ),
+
+                    const SizedBox(height: 32),
+
                     // Seção de Skills
                     Container(
                       width: double.infinity,
@@ -218,6 +255,10 @@ class _WelcomePageState extends State<WelcomePage>
                           _buildCheckItem('Configurar o Ambiente'),
                           _buildCheckItem('Criar um Projeto Flutter'),
                           _buildCheckItem('Subir o Projeto no GitHub'),
+                          _buildCheckItem('Classe Pessoa (Nome/Peso/Altura)'),
+                          _buildCheckItem('Calculadora IMC com validação'),
+                          _buildCheckItem('Tratamento de exceções'),
+                          _buildCheckItem('Testes unitários'),
                         ],
                       ),
                     ),
@@ -330,11 +371,13 @@ class _WelcomePageState extends State<WelcomePage>
             ),
           ),
           const SizedBox(width: 12),
-          Text(
-            text,
-            style: TextStyle(
-              fontSize: 15,
-              color: Colors.white.withValues(alpha: 0.85),
+          Expanded(
+            child: Text(
+              text,
+              style: TextStyle(
+                fontSize: 15,
+                color: Colors.white.withValues(alpha: 0.85),
+              ),
             ),
           ),
         ],
