@@ -74,13 +74,12 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
       _animController.reset();
       _animController.forward();
 
-      // Printar na tela o resultado do cálculo (também no console/terminal)
       debugPrint('===== RESULTADO IMC =====');
       debugPrint('Nome: ${pessoa.nome}');
       debugPrint('Peso: ${pessoa.peso} kg');
       debugPrint('Altura: ${pessoa.altura} m');
       debugPrint('IMC: ${imc.toStringAsFixed(2)}');
-      debugPrint('Classificação: $classificacao');
+      debugPrint('Classificacao: $classificacao');
       debugPrint('=========================');
     } on ArgumentError catch (e) {
       setState(() {
@@ -155,7 +154,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  // Header
+
                   Row(
                     children: [
                       IconButton(
@@ -192,7 +191,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 32),
 
-                  // Ícone central
+
                   Container(
                     width: 80,
                     height: 80,
@@ -221,7 +220,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 32),
 
-                  // Campo Nome
+
                   _buildTextField(
                     controller: _nomeController,
                     label: 'Nome',
@@ -237,7 +236,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 16),
 
-                  // Campo Peso
+
                   _buildTextField(
                     controller: _pesoController,
                     label: 'Peso (kg)',
@@ -263,7 +262,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 16),
 
-                  // Campo Altura
+
                   _buildTextField(
                     controller: _alturaController,
                     label: 'Altura (m) — ex: 1.75',
@@ -289,7 +288,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 24),
 
-                  // Erro
+
                   if (_erroMsg != null)
                     Container(
                       padding: const EdgeInsets.all(12),
@@ -318,7 +317,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   if (_erroMsg != null) const SizedBox(height: 16),
 
-                  // Botões
+
                   Row(
                     children: [
                       Expanded(
@@ -360,7 +359,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 32),
 
-                  // Resultado
+
                   if (_mostrarResultado)
                     FadeTransition(
                       opacity: _fadeAnim,
@@ -429,7 +428,7 @@ class _ImcCalculatorScreenState extends State<ImcCalculatorScreen>
 
                   const SizedBox(height: 24),
 
-                  // Tabela de referência
+
                   Container(
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(

@@ -94,7 +94,7 @@ class _WelcomePageState extends State<WelcomePage>
                 ),
                 child: Column(
                   children: [
-                    // Logo Flutter animado
+
                     Container(
                       width: 120,
                       height: 120,
@@ -120,7 +120,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 32),
 
-                    // Título
+
                     const Text(
                       'Projeto Flutter',
                       style: TextStyle(
@@ -133,7 +133,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 8),
 
-                    // Subtítulo
+
                     Text(
                       'Desafio DIO - Formação Flutter',
                       style: TextStyle(
@@ -145,7 +145,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 40),
 
-                    // Card principal
+
                     _buildInfoCard(
                       icon: Icons.person_outline,
                       title: 'Desenvolvedor',
@@ -182,7 +182,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 40),
 
-                    // Botão Calculadora IMC
+
                     SizedBox(
                       width: double.infinity,
                       child: ElevatedButton.icon(
@@ -218,7 +218,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 32),
 
-                    // Seção de Skills
+
                     Container(
                       width: double.infinity,
                       padding: const EdgeInsets.all(24),
@@ -265,7 +265,7 @@ class _WelcomePageState extends State<WelcomePage>
 
                     const SizedBox(height: 32),
 
-                    // Footer
+
                     Text(
                       '© 2026 - Gabriel Rezende Coelho',
                       style: TextStyle(

@@ -1,14 +1,8 @@
-/// Classe que representa uma Pessoa com nome, peso e altura.
-///
-/// Utilizada para calcular o IMC (Índice de Massa Corporal).
 class Pessoa {
   final String nome;
   final double peso;
   final double altura;
 
-  /// Cria uma instância de [Pessoa].
-  ///
-  /// Lança [ArgumentError] se os valores forem inválidos.
   Pessoa({
     required this.nome,
     required this.peso,
@@ -17,7 +11,6 @@ class Pessoa {
     _validar();
   }
 
-  /// Valida os dados da pessoa.
   void _validar() {
     if (nome.trim().isEmpty) {
       throw ArgumentError('O nome não pode ser vazio.');
@@ -36,14 +29,10 @@ class Pessoa {
     }
   }
 
-  /// Calcula o IMC (Índice de Massa Corporal).
-  ///
-  /// Fórmula: IMC = peso / (altura * altura)
   double calcularIMC() {
     return peso / (altura * altura);
   }
 
-  /// Retorna a classificação do IMC de acordo com a OMS.
   String classificacaoIMC() {
     final imc = calcularIMC();
 
